@@ -22,3 +22,5 @@ const ROUTE_PRODUCTS = '/products';
 // API domain
 const API_DOMAIN = 'http://api.rental-fleet.com:8080';
 
+$ini_array = parse_ini_file(__DIR__ . '//../../api.ini', true);
+define('RENTALFLEET_API_KEY', $ini_array['api']['key']);

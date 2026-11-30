@@ -15,10 +15,12 @@ class API {
         array $data = [],
         int $connectTimeout = 3,
         int $timeout = 5
+        
     ){
         
         try {
 
+        $headers[] = createHeaderEntry('x-api-key', RENTALFLEET_API_KEY);
             // Fait la requête à l'API
             $response = Curl::send(
                 method: $method,
